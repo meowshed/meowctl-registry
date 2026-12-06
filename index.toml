@@ -16,7 +16,7 @@ compat = 1
 
 [modules.dotmeow]
 repo     = "meowshed/dotmeow"
-versions = ["0.3.27", "0.3.28", "0.3.29", "0.3.30", "0.3.31", "0.3.32", "0.3.33", "0.3.34", "0.3.35", "0.3.36", "0.3.37", "0.3.38", "0.3.39", "0.3.40", "0.3.41", "0.3.42"]
+versions = ["0.3.27", "0.3.28", "0.3.29", "0.3.30", "0.3.31", "0.3.32", "0.3.33", "0.3.34", "0.3.35", "0.3.36", "0.3.37", "0.3.38", "0.3.39", "0.3.40", "0.3.41", "0.3.42", "0.3.43"]
 source   = "https://github.com/meowshed/dotmeow/releases/download/{version}/dotmeow-{version_no_v}.tar.gz"
 
 [modules.dotmeow.integrity]
@@ -36,10 +36,11 @@ source   = "https://github.com/meowshed/dotmeow/releases/download/{version}/dotm
 "0.3.40" = "sha384-eR1WbhfcJgasc2TBJP+NYl5fKBskwq63hSLLUvBpwaRa7tvZT4Cm7wQ0YAMbx0IR"
 "0.3.41" = "sha384-IcZFxYPOPix4Att2V83TkIBRb+maUeW3kEqSOUlQGXXt/nxtpJJfOl5ojc6H+3ie"
 "0.3.42" = "sha384-XUYTpGoziVtXkhJu1wh7UplKmMCP/bu4cH1U0i6rhKECuBl8536NeJGB0nr+SOWy"
+"0.3.43" = "sha384-xUypx+b2XoV+7RMYFtHK6ILqlAHeySy4V6TZpylyiL7MvGdrvRCCpRdoSCVGxuMJ"
 
 [modules.stdlib]
 repo     = "meowshed/meowctl-stdlib"
-versions = ["0.2.17", "0.2.18", "0.2.19", "0.2.20", "0.2.21", "0.2.22"]
+versions = ["0.2.17", "0.2.18", "0.2.19", "0.2.20", "0.2.21", "0.2.22", "0.2.23"]
 source   = "https://github.com/meowshed/meowctl-stdlib/releases/download/{version}/meowctl-stdlib-{version_no_v}.tar.gz"
 
 [modules.stdlib.integrity]
@@ -49,6 +50,7 @@ source   = "https://github.com/meowshed/meowctl-stdlib/releases/download/{versio
 "0.2.20" = "sha384-oKLuBMvQPIfxO3luH2iYZeTTT3Iht8VUh6V7Y4UYfRtmpFPCLY6ym6ajoCoW7P2t"
 "0.2.21" = "sha384-gP4CCYDXmvu7w6h1LG6PCQUC3IDMBbqKaZQ//wUkK52+EYwuYPKpEsgJGN14Klew"
 "0.2.22" = "sha384-2YhhkUqcVFq47S1gvTQrtHTKrvvJM0AINlrawjOHY20uA0kjLTE68hrWcXHeYJTd"
+"0.2.23" = "sha384-K0tY7sho7VaemhLrAbw4qCaiaC4tGTrPuy2sxsrsXCKWCB3RD5CP2SLvlwGibth5"
 
 [modules.adaptive-keyboard-layouts]
 repo     = "meowshed/adaptive-keyboard-layouts"
