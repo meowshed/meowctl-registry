@@ -16,7 +16,7 @@ compat = 1
 
 [modules.dotmeow]
 repo     = "meowshed/dotmeow"
-versions = ["0.3.27", "0.3.28", "0.3.29", "0.3.30", "0.3.31", "0.3.32", "0.3.33", "0.3.34", "0.3.35", "0.3.36", "0.3.37", "0.3.38", "0.3.39", "0.3.40", "0.3.41", "0.3.42", "0.3.43", "0.3.44"]
+versions = ["0.3.27", "0.3.28", "0.3.29", "0.3.30", "0.3.31", "0.3.32", "0.3.33", "0.3.34", "0.3.35", "0.3.36", "0.3.37", "0.3.38", "0.3.39", "0.3.40", "0.3.41", "0.3.42", "0.3.43", "0.3.44", "0.3.45"]
 source   = "https://github.com/meowshed/dotmeow/releases/download/{version}/dotmeow-{version_no_v}.tar.gz"
 
 [modules.dotmeow.integrity]
@@ -38,6 +38,7 @@ source   = "https://github.com/meowshed/dotmeow/releases/download/{version}/dotm
 "0.3.42" = "sha384-XUYTpGoziVtXkhJu1wh7UplKmMCP/bu4cH1U0i6rhKECuBl8536NeJGB0nr+SOWy"
 "0.3.43" = "sha384-xUypx+b2XoV+7RMYFtHK6ILqlAHeySy4V6TZpylyiL7MvGdrvRCCpRdoSCVGxuMJ"
 "0.3.44" = "sha384-1+azOqcwFpoeyBt7Ypob+SbI3xdgrGxQn0ZEazOM0/zv9mE/kdH9eQC70KfXRDgT"
+"0.3.45" = "sha384-u8AT0u55PA6knLLwd5TxanxSiRFDfw+mRqCng3kgpHBS4NVQp3KL/ssaXTtfkCKO"
 
 [modules.stdlib]
 repo     = "meowshed/meowctl-stdlib"
