@@ -16,7 +16,7 @@ compat = 1
 
 [modules.dotmeow]
 repo     = "meowshed/dotmeow"
-versions = ["0.3.27", "0.3.28", "0.3.29", "0.3.30", "0.3.31", "0.3.32", "0.3.33", "0.3.34", "0.3.35", "0.3.36", "0.3.37", "0.3.38", "0.3.39", "0.3.40", "0.3.41", "0.3.42", "0.3.43", "0.3.44", "0.3.45", "0.3.46", "0.3.47"]
+versions = ["0.3.27", "0.3.28", "0.3.29", "0.3.30", "0.3.31", "0.3.32", "0.3.33", "0.3.34", "0.3.35", "0.3.36", "0.3.37", "0.3.38", "0.3.39", "0.3.40", "0.3.41", "0.3.42", "0.3.43", "0.3.44", "0.3.45", "0.3.46", "0.3.47", "0.3.48"]
 source   = "https://github.com/meowshed/dotmeow/releases/download/{version}/dotmeow-{version_no_v}.tar.gz"
 
 [modules.dotmeow.integrity]
@@ -41,10 +41,11 @@ source   = "https://github.com/meowshed/dotmeow/releases/download/{version}/dotm
 "0.3.45" = "sha384-u8AT0u55PA6knLLwd5TxanxSiRFDfw+mRqCng3kgpHBS4NVQp3KL/ssaXTtfkCKO"
 "0.3.46" = "sha384-plxX2ftngwP5dlFpUDmwxaNGuSIAWeNdOqqgfevstQ7X2UYCs8G1QmbNlNaXp+nW"
 "0.3.47" = "sha384-QfI7WXgo+YV7NU+Z8foiU4z8u0pvIeYG03RENIERyYgdF0Q/zjzqNnMtyPYCLArU"
+"0.3.48" = "sha384-9UStfZ8CFvqNA/AyROQYIgofKDZLHDK7Lm1d8raQ5h6vdETUK/33mSNiHCx8PYpa"
 
 [modules.stdlib]
 repo     = "meowshed/meowctl-stdlib"
-versions = ["0.2.17", "0.2.18", "0.2.19", "0.2.20", "0.2.21", "0.2.22", "0.2.23", "0.2.24"]
+versions = ["0.2.17", "0.2.18", "0.2.19", "0.2.20", "0.2.21", "0.2.22", "0.2.23", "0.2.24", "0.2.25"]
 source   = "https://github.com/meowshed/meowctl-stdlib/releases/download/{version}/meowctl-stdlib-{version_no_v}.tar.gz"
 
 [modules.stdlib.integrity]
@@ -56,6 +57,7 @@ source   = "https://github.com/meowshed/meowctl-stdlib/releases/download/{versio
 "0.2.22" = "sha384-2YhhkUqcVFq47S1gvTQrtHTKrvvJM0AINlrawjOHY20uA0kjLTE68hrWcXHeYJTd"
 "0.2.23" = "sha384-K0tY7sho7VaemhLrAbw4qCaiaC4tGTrPuy2sxsrsXCKWCB3RD5CP2SLvlwGibth5"
 "0.2.24" = "sha384-Adhk6zntIUakg92IdR8qx+GgZ344mpiAAzps/rypqXhKXNKSv5ofjWcOG5r3T4gG"
+"0.2.25" = "sha384-vPr58+e5tf42GnnhYNfbaOe5EtqDDx7yas3RO5F0RCoDsRu42mlZCWWamVAvCpid"
 
 [modules.adaptive-keyboard-layouts]
 repo     = "meowshed/adaptive-keyboard-layouts"
