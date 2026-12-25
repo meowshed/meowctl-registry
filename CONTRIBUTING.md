@@ -94,11 +94,22 @@ Follow the same steps as above. In `index.toml`:
 ## No-overwrite policy
 
 **Published versions are immutable.** Once a version appears in `index.toml`
-and is merged to `main`, it must never be removed or modified. The meowctl
+and is merged to `main`, it must never be removed or modified, except when
+the whole module is withdrawn (see below). The meowctl
 lock file relies on version stability for reproducible installs.
 
 If a published tarball must be replaced (e.g. security fix), publish a new
 version (patch bump). Do not delete or re-upload the existing release asset.
+
+## Withdrawing a module
+
+A module that is no longer maintained can leave the index as a whole. In one PR,
+delete its `[modules.<name>]` and `[modules.<name>.integrity]` tables from
+`index.toml` and add its name to `withdrawn-modules.txt`. Removing single
+versions of a module stays forbidden, and a withdrawn name can't be reused.
+
+Withdrawing breaks resolution for anyone who still depends on the module, so
+remove it from its dependents first.
 
 ## CI validation
 
@@ -106,7 +117,8 @@ Every PR is validated automatically by `.github/workflows/validate.yml`.
 The check:
 
 - Parses `index.toml` and reports TOML syntax errors.
-- Verifies no existing `(module, version)` pair has been modified or removed.
+- Verifies no existing `(module, version)` pair has been removed, unless the whole module is
+  listed in `withdrawn-modules.txt`.
 - Sends a HEAD request to each tarball URL to confirm it is reachable (HTTP 200).
 
 PRs that fail validation will not be merged.
