@@ -6,7 +6,8 @@
 #   2. Every module entry has versions and source fields.
 #   3. Every version listed in versions has a corresponding integrity entry
 #      in the [modules.<name>.integrity] subtable.
-#   4. No existing (module, version) has been removed compared to base branch.
+#   4. No existing (module, version) has been removed compared to base branch,
+#      unless the whole module is listed in withdrawn-modules.txt.
 #   5. Every tarball URL resolves (HTTP HEAD, 200 OK).
 #
 # Usage:
@@ -18,6 +19,7 @@ set -euo pipefail
 
 HEAD_INDEX="${1:?usage: validate-index.sh <head-index.toml> [base-index.toml]}"
 BASE_INDEX="${2:-}"
+WITHDRAWN_FILE="$(dirname "${BASH_SOURCE[0]}")/../withdrawn-modules.txt"
 
 FAIL=0
 
@@ -149,10 +151,31 @@ else
     REMOVED=$(comm -23 /tmp/_base_pairs.txt /tmp/_head_pairs.txt || true)
     rm -f /tmp/_base_pairs.txt /tmp/_head_pairs.txt
 
-    if [ -n "$REMOVED" ]; then
-        fail "versions removed from index (published versions are immutable): $REMOVED"
+    # A withdrawn module may leave the index, but only as a whole: one that is
+    # both withdrawn and still listed is a mistake.
+    WITHDRAWN=""
+    if [ -f "$WITHDRAWN_FILE" ]; then
+        WITHDRAWN=$(sed -e 's/#.*//' -e 's/[[:space:]]//g' -e '/^$/d' "$WITHDRAWN_FILE")
+    fi
+    for MOD in $WITHDRAWN; do
+        if grep -qxF "[modules.$MOD]" "$HEAD_INDEX"; then
+            fail "module '$MOD' is in withdrawn-modules.txt but still in the index"
+        fi
+    done
+
+    FORBIDDEN=""
+    for PAIR in $REMOVED; do
+        if grep -qxF -- "${PAIR%@*}" <<< "$WITHDRAWN"; then
+            pass "$PAIR withdrawn"
+        else
+            FORBIDDEN+=" $PAIR"
+        fi
+    done
+
+    if [ -n "$FORBIDDEN" ]; then
+        fail "versions removed from index (published versions are immutable):$FORBIDDEN"
     else
-        pass "no published versions removed"
+        pass "no published versions removed without a withdrawal"
     fi
 fi
 

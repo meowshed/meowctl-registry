@@ -1,0 +1,7 @@
+# Modules withdrawn from the registry, one name per line.
+#
+# validate-index.sh lets a module leave index.toml only when it is listed here,
+# and only as a whole. A listed name must not appear in index.toml again.
+adaptive-keyboard-layouts
+meowvim-keyboard-layouts
+zjstatus-widgets
